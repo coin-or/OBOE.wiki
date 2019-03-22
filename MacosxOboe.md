@@ -1,5 +1,4 @@
-= OBOE installation on Mac OS X with fink=
-
+# OBOE installation on Mac OS X with fink
 
 ## Introduction
 
